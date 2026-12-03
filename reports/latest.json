@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "next_session": "2026-12-03",
-  "updated_at": "2026-12-02T17:56:22+08:00",
+  "date": "2026-12-03",
+  "next_session": "2026-12-04",
+  "updated_at": "2026-12-03T17:40:38+08:00",
   "quality": {
     "coverage": 3190,
     "missing": 118,
@@ -14,320 +14,265 @@
       "note": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
       "candidates": [
         {
-          "code": "000988",
-          "name": "华工科技",
+          "code": "002407",
+          "name": "多氟多",
           "route": "待缺口",
-          "close": 79.11,
+          "close": 23.74,
           "score": null
         },
         {
-          "code": "002436",
-          "name": "兴森科技",
+          "code": "002131",
+          "name": "利欧股份",
           "route": "待缺口",
-          "close": 33.58,
+          "close": 4.4,
           "score": null
         },
         {
-          "code": "600601",
-          "name": "方正科技",
+          "code": "002265",
+          "name": "建设工业",
           "route": "待缺口",
-          "close": 9.85,
+          "close": 23.91,
           "score": null
         },
         {
-          "code": "601869",
-          "name": "长飞光纤",
+          "code": "002152",
+          "name": "广电运通",
           "route": "待缺口",
-          "close": 282.81,
+          "close": 9.94,
           "score": null
         },
         {
-          "code": "600839",
-          "name": "四川长虹",
+          "code": "603823",
+          "name": "百合花",
           "route": "待缺口",
-          "close": 7.61,
+          "close": 33.12,
           "score": null
         },
         {
-          "code": "000062",
-          "name": "深圳华强",
+          "code": "002549",
+          "name": "凯美特气",
           "route": "待缺口",
-          "close": 23.72,
+          "close": 12.6,
           "score": null
         },
         {
-          "code": "002439",
-          "name": "启明星辰",
+          "code": "000564",
+          "name": "供销大集",
           "route": "待缺口",
-          "close": 14.71,
+          "close": 1.42,
           "score": null
         },
         {
-          "code": "603366",
-          "name": "日出东方",
+          "code": "002971",
+          "name": "和远气体",
           "route": "待缺口",
-          "close": 9.82,
+          "close": 37.27,
           "score": null
         },
         {
-          "code": "002792",
-          "name": "通宇通讯",
+          "code": "601678",
+          "name": "滨化股份",
           "route": "待缺口",
-          "close": 25.85,
+          "close": 4.64,
           "score": null
         },
         {
-          "code": "603011",
-          "name": "合锻智能",
+          "code": "002268",
+          "name": "电科网安",
           "route": "待缺口",
-          "close": 17.15,
+          "close": 15.37,
           "score": null
         },
         {
-          "code": "603881",
-          "name": "数据港",
+          "code": "002104",
+          "name": "恒宝股份",
           "route": "待缺口",
-          "close": 20.86,
+          "close": 9.47,
           "score": null
         },
         {
-          "code": "002947",
-          "name": "恒铭达",
+          "code": "002017",
+          "name": "东信和平",
           "route": "待缺口",
-          "close": 53.08,
+          "close": 13.01,
           "score": null
         },
         {
-          "code": "002065",
-          "name": "东华软件",
-          "route": "待缺口",
-          "close": 6.71,
-          "score": null
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "route": "待缺口",
-          "close": 26.17,
-          "score": null
-        },
-        {
-          "code": "002565",
-          "name": "顺灏股份",
+          "code": "000555",
+          "name": "神州信息",
           "route": "待缺口",
           "close": 10.73,
           "score": null
         },
         {
-          "code": "603708",
-          "name": "家家悦",
+          "code": "603738",
+          "name": "泰晶科技",
           "route": "待缺口",
-          "close": 11.24,
+          "close": 25.98,
           "score": null
         },
         {
-          "code": "600611",
-          "name": "大众交通",
+          "code": "603977",
+          "name": "国泰集团",
           "route": "待缺口",
-          "close": 4.21,
+          "close": 10.36,
           "score": null
         },
         {
-          "code": "603496",
-          "name": "恒为科技",
+          "code": "002915",
+          "name": "中欣氟材",
           "route": "待缺口",
-          "close": 22.46,
+          "close": 14.92,
           "score": null
         },
         {
-          "code": "000536",
-          "name": "华映科技",
+          "code": "600328",
+          "name": "中盐化工",
           "route": "待缺口",
-          "close": 3.28,
+          "close": 5.4,
           "score": null
         },
         {
-          "code": "002443",
-          "name": "金洲管道",
+          "code": "003002",
+          "name": "壶化股份",
           "route": "待缺口",
-          "close": 11.24,
+          "close": 14.04,
           "score": null
         },
         {
-          "code": "002183",
-          "name": "怡亚通",
+          "code": "002093",
+          "name": "国脉科技",
           "route": "待缺口",
-          "close": 3.89,
+          "close": 7.46,
           "score": null
         },
         {
-          "code": "603232",
-          "name": "格尔软件",
+          "code": "002058",
+          "name": "紫竹高科",
           "route": "待缺口",
-          "close": 16.01,
+          "close": 21.45,
           "score": null
         },
         {
-          "code": "603583",
-          "name": "捷昌驱动",
+          "code": "002274",
+          "name": "华昌化工",
           "route": "待缺口",
-          "close": 27.85,
+          "close": 4.91,
           "score": null
         },
         {
-          "code": "000860",
-          "name": "顺鑫农业",
+          "code": "002054",
+          "name": "德美化工",
           "route": "待缺口",
-          "close": 12.08,
+          "close": 6.74,
           "score": null
         },
         {
-          "code": "000409",
-          "name": "云鼎科技",
+          "code": "002069",
+          "name": "獐子岛",
           "route": "待缺口",
-          "close": 9.7,
+          "close": 3.74,
           "score": null
         },
         {
-          "code": "002388",
-          "name": "新亚制程",
+          "code": "000788",
+          "name": "北大医药",
           "route": "待缺口",
-          "close": 5.62,
+          "close": 5.13,
           "score": null
         },
         {
-          "code": "603595",
-          "name": "东尼电子",
+          "code": "000545",
+          "name": "金浦钛业",
           "route": "待缺口",
-          "close": 31.46,
+          "close": 2.0,
           "score": null
         },
         {
-          "code": "603706",
-          "name": "东方环宇",
+          "code": "002783",
+          "name": "凯龙股份",
           "route": "待缺口",
-          "close": 22.43,
+          "close": 7.46,
           "score": null
         },
         {
-          "code": "603051",
-          "name": "鹿山新材",
+          "code": "003017",
+          "name": "大洋生物",
           "route": "待缺口",
-          "close": 27.7,
+          "close": 20.31,
           "score": null
         },
         {
-          "code": "603270",
-          "name": "金帝股份",
+          "code": "603029",
+          "name": "天鹅股份",
           "route": "待缺口",
-          "close": 28.7,
+          "close": 16.56,
           "score": null
         },
         {
-          "code": "603887",
-          "name": "城地香江",
+          "code": "600470",
+          "name": "六国化工",
           "route": "待缺口",
-          "close": 9.81,
+          "close": 4.76,
           "score": null
         },
         {
-          "code": "000925",
-          "name": "众合科技",
+          "code": "003042",
+          "name": "中农联合",
           "route": "待缺口",
-          "close": 6.82,
+          "close": 12.68,
           "score": null
         },
         {
-          "code": "002930",
-          "name": "宏川智慧",
+          "code": "600579",
+          "name": "中化装备",
           "route": "待缺口",
-          "close": 7.7,
+          "close": 6.86,
           "score": null
         },
         {
-          "code": "600605",
-          "name": "汇通能源",
+          "code": "000691",
+          "name": "亚太实业",
           "route": "待缺口",
-          "close": 25.41,
+          "close": 6.67,
           "score": null
         },
         {
-          "code": "605128",
-          "name": "上海沿浦",
+          "code": "001223",
+          "name": "欧克科技",
           "route": "待缺口",
-          "close": 20.48,
+          "close": 33.53,
           "score": null
         },
         {
-          "code": "603206",
-          "name": "嘉环科技",
+          "code": "002909",
+          "name": "集泰股份",
           "route": "待缺口",
-          "close": 16.79,
-          "score": null
-        },
-        {
-          "code": "600892",
-          "name": "大晟文化",
-          "route": "待缺口",
-          "close": 4.92,
-          "score": null
-        },
-        {
-          "code": "603109",
-          "name": "神驰机电",
-          "route": "待缺口",
-          "close": 16.65,
-          "score": null
-        },
-        {
-          "code": "603097",
-          "name": "江苏华辰",
-          "route": "待缺口",
-          "close": 23.01,
-          "score": null
-        },
-        {
-          "code": "603080",
-          "name": "新疆火炬",
-          "route": "待缺口",
-          "close": 20.42,
-          "score": null
-        },
-        {
-          "code": "002331",
-          "name": "皖通科技",
-          "route": "待缺口",
-          "close": 7.13,
-          "score": null
-        },
-        {
-          "code": "002767",
-          "name": "先锋电子",
-          "route": "待缺口",
-          "close": 14.93,
-          "score": null
-        },
-        {
-          "code": "603880",
-          "name": "南卫股份",
-          "route": "待缺口",
-          "close": 6.64,
-          "score": null
-        },
-        {
-          "code": "001268",
-          "name": "联合精密",
-          "route": "待缺口",
-          "close": 19.58,
+          "close": 5.82,
           "score": null
         }
       ]
     },
     "H1": {
       "title": "H1 BF主线 / FB补位",
-      "status": "无候选",
-      "note": "BF门控关闭，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-      "candidates": []
+      "status": "待开盘",
+      "note": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+      "candidates": [
+        {
+          "code": "002246",
+          "name": "北化股份",
+          "route": "BF A",
+          "close": 24.74,
+          "score": 3.0
+        },
+        {
+          "code": "002226",
+          "name": "江南化工",
+          "route": "BF A",
+          "close": 6.78,
+          "score": 3.0
+        }
+      ]
     },
     "S2_1": {
       "title": "趋势1 双门控稳健",
@@ -335,39 +280,39 @@
       "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
       "candidates": [
         {
-          "code": "002026",
-          "name": "山东威达",
-          "route": "观察",
-          "close": 14.2,
-          "score": 16.04515
-        },
-        {
-          "code": "000721",
-          "name": "西安饮食",
-          "route": "观察",
-          "close": 6.07,
-          "score": 14.610905
-        },
-        {
           "code": "000158",
           "name": "常山北明",
           "route": "观察",
-          "close": 20.33,
-          "score": 13.037863
+          "close": 22.36,
+          "score": 16.304945
         },
         {
-          "code": "002261",
-          "name": "拓维信息",
+          "code": "002783",
+          "name": "凯龙股份",
           "route": "观察",
-          "close": 30.7,
-          "score": 12.557613
+          "close": 7.46,
+          "score": 14.267385
         },
         {
-          "code": "600505",
-          "name": "西昌电力",
+          "code": "002096",
+          "name": "易普力",
           "route": "观察",
-          "close": 10.48,
-          "score": 12.44754
+          "close": 9.41,
+          "score": 13.727747
+        },
+        {
+          "code": "603583",
+          "name": "捷昌驱动",
+          "route": "观察",
+          "close": 30.64,
+          "score": 13.362811
+        },
+        {
+          "code": "000716",
+          "name": "黑芝麻",
+          "route": "观察",
+          "close": 6.77,
+          "score": 13.166494
         }
       ]
     },
@@ -377,39 +322,39 @@
       "note": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
       "candidates": [
         {
-          "code": "002026",
-          "name": "山东威达",
-          "route": "可复核",
-          "close": 14.2,
-          "score": 16.04515
-        },
-        {
-          "code": "000721",
-          "name": "西安饮食",
-          "route": "可复核",
-          "close": 6.07,
-          "score": 14.610905
-        },
-        {
           "code": "000158",
           "name": "常山北明",
           "route": "可复核",
-          "close": 20.33,
-          "score": 13.037863
+          "close": 22.36,
+          "score": 16.304945
         },
         {
-          "code": "002261",
-          "name": "拓维信息",
+          "code": "002783",
+          "name": "凯龙股份",
           "route": "可复核",
-          "close": 30.7,
-          "score": 12.557613
+          "close": 7.46,
+          "score": 14.267385
         },
         {
-          "code": "600505",
-          "name": "西昌电力",
+          "code": "002096",
+          "name": "易普力",
           "route": "可复核",
-          "close": 10.48,
-          "score": 12.44754
+          "close": 9.41,
+          "score": 13.727747
+        },
+        {
+          "code": "603583",
+          "name": "捷昌驱动",
+          "route": "可复核",
+          "close": 30.64,
+          "score": 13.362811
+        },
+        {
+          "code": "000716",
+          "name": "黑芝麻",
+          "route": "可复核",
+          "close": 6.77,
+          "score": 13.166494
         }
       ]
     },
@@ -419,39 +364,39 @@
       "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
       "candidates": [
         {
-          "code": "002026",
-          "name": "山东威达",
-          "route": "观察",
-          "close": 14.2,
-          "score": 16.317654
-        },
-        {
-          "code": "000721",
-          "name": "西安饮食",
-          "route": "观察",
-          "close": 6.07,
-          "score": 14.247483
-        },
-        {
-          "code": "002261",
-          "name": "拓维信息",
-          "route": "观察",
-          "close": 30.7,
-          "score": 13.753441
-        },
-        {
-          "code": "600505",
-          "name": "西昌电力",
-          "route": "观察",
-          "close": 10.48,
-          "score": 12.902075
-        },
-        {
           "code": "000158",
           "name": "常山北明",
           "route": "观察",
-          "close": 20.33,
-          "score": 12.825876
+          "close": 22.36,
+          "score": 17.229749
+        },
+        {
+          "code": "002783",
+          "name": "凯龙股份",
+          "route": "观察",
+          "close": 7.46,
+          "score": 14.122177
+        },
+        {
+          "code": "002096",
+          "name": "易普力",
+          "route": "观察",
+          "close": 9.41,
+          "score": 13.807891
+        },
+        {
+          "code": "603583",
+          "name": "捷昌驱动",
+          "route": "观察",
+          "close": 30.64,
+          "score": 13.348508
+        },
+        {
+          "code": "603977",
+          "name": "国泰集团",
+          "route": "观察",
+          "close": 10.36,
+          "score": 12.16908
         }
       ]
     },
@@ -461,39 +406,39 @@
       "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
       "candidates": [
         {
-          "code": "002026",
-          "name": "山东威达",
-          "route": "观察",
-          "close": 14.2,
-          "score": 16.04515
-        },
-        {
-          "code": "000721",
-          "name": "西安饮食",
-          "route": "观察",
-          "close": 6.07,
-          "score": 14.610905
-        },
-        {
           "code": "000158",
           "name": "常山北明",
           "route": "观察",
-          "close": 20.33,
-          "score": 13.037863
+          "close": 22.36,
+          "score": 16.304945
         },
         {
-          "code": "002261",
-          "name": "拓维信息",
+          "code": "002783",
+          "name": "凯龙股份",
           "route": "观察",
-          "close": 30.7,
-          "score": 12.557613
+          "close": 7.46,
+          "score": 14.267385
         },
         {
-          "code": "600505",
-          "name": "西昌电力",
+          "code": "002096",
+          "name": "易普力",
           "route": "观察",
-          "close": 10.48,
-          "score": 12.44754
+          "close": 9.41,
+          "score": 13.727747
+        },
+        {
+          "code": "603583",
+          "name": "捷昌驱动",
+          "route": "观察",
+          "close": 30.64,
+          "score": 13.362811
+        },
+        {
+          "code": "000716",
+          "name": "黑芝麻",
+          "route": "观察",
+          "close": 6.77,
+          "score": 13.166494
         }
       ]
     },
@@ -503,25 +448,25 @@
       "note": "沪深300 MA20通过，E开盘复核可成交性。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
       "candidates": [
         {
-          "code": "000716",
-          "name": "黑芝麻",
-          "route": "Top3",
-          "close": 6.66,
-          "score": 0.025449
-        },
-        {
           "code": "000158",
           "name": "常山北明",
           "route": "Top3",
-          "close": 20.33,
-          "score": 0.024124
+          "close": 22.36,
+          "score": 0.026002
         },
         {
-          "code": "002261",
-          "name": "拓维信息",
+          "code": "000525",
+          "name": "红太阳",
           "route": "Top3",
-          "close": 30.7,
-          "score": 0.021278
+          "close": 5.7,
+          "score": 0.021198
+        },
+        {
+          "code": "000716",
+          "name": "黑芝麻",
+          "route": "Top3",
+          "close": 6.77,
+          "score": 0.019624
         }
       ]
     }
