@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-21",
+  "next_session": "2026-12-22",
+  "updated_at": "2026-12-22T02:46:43+08:00",
+  "quality": {
+    "coverage": 3188,
+    "missing": 121,
+    "source": "daily"
+  },
+  "strategies": {
+    "P2": {
+      "title": "P2 首板低开",
+      "status": "待开盘",
+      "note": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+      "candidates": [
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "route": "待缺口",
+          "close": 13.77,
+          "score": null
+        },
+        {
+          "code": "002432",
+          "name": "九安医疗",
+          "route": "待缺口",
+          "close": 69.85,
+          "score": null
+        },
+        {
+          "code": "002131",
+          "name": "利欧股份",
+          "route": "待缺口",
+          "close": 4.35,
+          "score": null
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "route": "待缺口",
+          "close": 14.54,
+          "score": null
+        },
+        {
+          "code": "603119",
+          "name": "浙江荣泰",
+          "route": "待缺口",
+          "close": 71.82,
+          "score": null
+        },
+        {
+          "code": "002139",
+          "name": "拓邦股份",
+          "route": "待缺口",
+          "close": 11.91,
+          "score": null
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "route": "待缺口",
+          "close": 7.55,
+          "score": null
+        },
+        {
+          "code": "002491",
+          "name": "通鼎互联",
+          "route": "待缺口",
+          "close": 14.05,
+          "score": null
+        },
+        {
+          "code": "002317",
+          "name": "众生药业",
+          "route": "待缺口",
+          "close": 22.26,
+          "score": null
+        },
+        {
+          "code": "002439",
+          "name": "启明星辰",
+          "route": "待缺口",
+          "close": 16.49,
+          "score": null
+        },
+        {
+          "code": "002506",
+          "name": "协鑫集成",
+          "route": "待缺口",
+          "close": 1.62,
+          "score": null
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "route": "待缺口",
+          "close": 34.62,
+          "score": null
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "route": "待缺口",
+          "close": 33.11,
+          "score": null
+        },
+        {
+          "code": "600391",
+          "name": "航发科技",
+          "route": "待缺口",
+          "close": 36.75,
+          "score": null
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "route": "待缺口",
+          "close": 17.39,
+          "score": null
+        },
+        {
+          "code": "601595",
+          "name": "上海电影",
+          "route": "待缺口",
+          "close": 30.26,
+          "score": null
+        },
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "route": "待缺口",
+          "close": 23.01,
+          "score": null
+        },
+        {
+          "code": "603712",
+          "name": "七一二",
+          "route": "待缺口",
+          "close": 12.56,
+          "score": null
+        },
+        {
+          "code": "002530",
+          "name": "金财互联",
+          "route": "待缺口",
+          "close": 7.17,
+          "score": null
+        },
+        {
+          "code": "002987",
+          "name": "京北方",
+          "route": "待缺口",
+          "close": 11.97,
+          "score": null
+        },
+        {
+          "code": "603926",
+          "name": "铁流股份",
+          "route": "待缺口",
+          "close": 27.2,
+          "score": null
+        },
+        {
+          "code": "600446",
+          "name": "金证股份",
+          "route": "待缺口",
+          "close": 10.26,
+          "score": null
+        },
+        {
+          "code": "603051",
+          "name": "鹿山新材",
+          "route": "待缺口",
+          "close": 35.39,
+          "score": null
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "route": "待缺口",
+          "close": 4.18,
+          "score": null
+        },
+        {
+          "code": "603135",
+          "name": "中重科技",
+          "route": "待缺口",
+          "close": 9.72,
+          "score": null
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "route": "待缺口",
+          "close": 21.26,
+          "score": null
+        },
+        {
+          "code": "603777",
+          "name": "来伊份",
+          "route": "待缺口",
+          "close": 13.19,
+          "score": null
+        },
+        {
+          "code": "603108",
+          "name": "润达医疗",
+          "route": "待缺口",
+          "close": 8.05,
+          "score": null
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "route": "待缺口",
+          "close": 32.52,
+          "score": null
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "route": "待缺口",
+          "close": 23.67,
+          "score": null
+        },
+        {
+          "code": "003004",
+          "name": "声迅股份",
+          "route": "待缺口",
+          "close": 44.32,
+          "score": null
+        },
+        {
+          "code": "600571",
+          "name": "信雅达",
+          "route": "待缺口",
+          "close": 11.14,
+          "score": null
+        },
+        {
+          "code": "001311",
+          "name": "多利科技",
+          "route": "待缺口",
+          "close": 16.7,
+          "score": null
+        },
+        {
+          "code": "600650",
+          "name": "锦江在线",
+          "route": "待缺口",
+          "close": 10.13,
+          "score": null
+        },
+        {
+          "code": "002021",
+          "name": "中捷资源",
+          "route": "待缺口",
+          "close": 2.27,
+          "score": null
+        },
+        {
+          "code": "603956",
+          "name": "威派格",
+          "route": "待缺口",
+          "close": 7.66,
+          "score": null
+        },
+        {
+          "code": "002912",
+          "name": "中新赛克",
+          "route": "待缺口",
+          "close": 23.93,
+          "score": null
+        },
+        {
+          "code": "002878",
+          "name": "元隆雅图",
+          "route": "待缺口",
+          "close": 12.27,
+          "score": null
+        },
+        {
+          "code": "002482",
+          "name": "广田集团",
+          "route": "待缺口",
+          "close": 0.97,
+          "score": null
+        },
+        {
+          "code": "603293",
+          "name": "埃泰克",
+          "route": "待缺口",
+          "close": 30.87,
+          "score": null
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "route": "待缺口",
+          "close": 21.52,
+          "score": null
+        },
+        {
+          "code": "603895",
+          "name": "天永智能",
+          "route": "待缺口",
+          "close": 27.06,
+          "score": null
+        },
+        {
+          "code": "001326",
+          "name": "联域股份",
+          "route": "待缺口",
+          "close": 62.8,
+          "score": null
+        }
+      ]
+    },
+    "H1": {
+      "title": "H1 BF主线 / FB补位",
+      "status": "待开盘",
+      "note": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+      "candidates": [
+        {
+          "code": "002212",
+          "name": "天融信",
+          "route": "BF A",
+          "close": 7.55,
+          "score": 3.0
+        },
+        {
+          "code": "600571",
+          "name": "信雅达",
+          "route": "BF A",
+          "close": 11.14,
+          "score": 3.0
+        }
+      ]
+    },
+    "S2_1": {
+      "title": "趋势1 双门控稳健",
+      "status": "门控关闭",
+      "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+      "candidates": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "route": "观察",
+          "close": 14.81,
+          "score": 15.950691
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "route": "观察",
+          "close": 4.18,
+          "score": 12.295781
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "route": "观察",
+          "close": 34.62,
+          "score": 11.140156
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "route": "观察",
+          "close": 9.85,
+          "score": 10.911093
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "route": "观察",
+          "close": 21.52,
+          "score": 10.294514
+        }
+      ]
+    },
+    "S2_2": {
+      "title": "趋势2 无门控稳健",
+      "status": "待开盘",
+      "note": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+      "candidates": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "route": "可复核",
+          "close": 14.81,
+          "score": 15.950691
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "route": "可复核",
+          "close": 4.18,
+          "score": 12.295781
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "route": "可复核",
+          "close": 34.62,
+          "score": 11.140156
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "route": "可复核",
+          "close": 9.85,
+          "score": 10.911093
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "route": "可复核",
+          "close": 21.52,
+          "score": 10.294514
+        }
+      ]
+    },
+    "S2_3": {
+      "title": "趋势3 双门控三核心",
+      "status": "门控关闭",
+      "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+      "candidates": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "route": "观察",
+          "close": 14.81,
+          "score": 15.788772
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "route": "观察",
+          "close": 4.18,
+          "score": 12.313818
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "route": "观察",
+          "close": 34.62,
+          "score": 10.823628
+        },
+        {
+          "code": "603109",
+          "name": "神驰机电",
+          "route": "观察",
+          "close": 18.94,
+          "score": 10.659215
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "route": "观察",
+          "close": 21.52,
+          "score": 10.487624
+        }
+      ]
+    },
+    "S2_4": {
+      "title": "趋势4 双门控自适应退出",
+      "status": "门控关闭",
+      "note": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+      "candidates": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "route": "观察",
+          "close": 14.81,
+          "score": 15.950691
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "route": "观察",
+          "close": 4.18,
+          "score": 12.295781
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "route": "观察",
+          "close": 34.62,
+          "score": 11.140156
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "route": "观察",
+          "close": 9.85,
+          "score": 10.911093
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "route": "观察",
+          "close": 21.52,
+          "score": 10.294514
+        }
+      ]
+    },
+    "HGB": {
+      "title": "HGB 稳健 Top3（23因子重建）",
+      "status": "门控关闭",
+      "note": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
+      "candidates": [
+        {
+          "code": "002368",
+          "name": "太极股份",
+          "route": "仅观察",
+          "close": 15.75,
+          "score": 0.034837
+        },
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "route": "仅观察",
+          "close": 14.81,
+          "score": 0.030559
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山A",
+          "route": "仅观察",
+          "close": 16.46,
+          "score": 0.023367
+        }
+      ]
+    }
+  }
+}
